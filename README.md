@@ -23,6 +23,10 @@ Plain HTML, CSS and JavaScript with no build step: open `index.html` or serve th
 | `data/geo.js` | Generated map shapes and country facts |
 | `tools/` | Regenerates `data/geo.js`, flags and fonts: `cd tools && npm install && npm run build` |
 
+## Publishing
+
+GitHub Pages serves the `gh-pages` branch, which mirrors `main`. Push a change to both: `git push origin HEAD:main HEAD:gh-pages`.
+
 ## Which countries
 
 The game asks about 195: the 193 UN members plus Vatican City and Palestine. Borders follow UN recognition. Other territories are drawn in a neutral colour and never asked. The game does not ask for the capitals of Israel and Palestine, whose status is disputed.
